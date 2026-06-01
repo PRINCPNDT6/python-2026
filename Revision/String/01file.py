@@ -38,7 +38,7 @@ print('Hello\tWorld') #\t for tab
 
 print(" \"Quotes\" and 'single qoutes' can be tricky.") #print single and double qoutes
 
-
+a = 'Hello'
 # it checks 'ell' is  in a And -its true
 if 'ell' in a: 
     print('yes')
