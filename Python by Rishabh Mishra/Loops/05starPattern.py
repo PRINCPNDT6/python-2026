@@ -16,6 +16,13 @@ while i > 0:
         print("*", end=" ")
     i -= 1
     print()
+#OutPut
+
+# * * * * * 
+# * * * * 
+# * * * 
+# * * 
+# * 
  
 
 # Method .2
@@ -23,13 +30,23 @@ for i in range(5):
     for j in range(1, i+1):
         print("*", end=" ")
     print()
-
+#OutPut
+# * 
+# * * 
+# * * * 
+# * * * * 
 
 # Method .3
 for i in range(5, 0, -1):
     for j in range(1, i+1):
         print("*", end=" ")
     print()
+    #Output
+    
+# * * * * 
+# * * * 
+# * * 
+# * 
  
 #Pyramid star pattern
 rows = 5
@@ -45,3 +62,9 @@ for i in range(1, rows + 1):
         print("* ", end="")
 
     print()
+    #Output
+#     * 
+#    * * 
+#   * * * 
+#  * * * * 
+# * * * * * 
