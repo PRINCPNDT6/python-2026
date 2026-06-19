@@ -1,19 +1,21 @@
 str = 'Prince Sharma'
+revStr = ''
  
 # for char in str.split(' '):
-#     revStr += char
-strList = list(str.split(' '))
+#     revStr = char + revStr
+# strList = list(str.split(' '))
  
 
 # print(strList)
 
-revList = []
-index = len(strList)
-while index >= 1:
-    revList.append(strList[index])
+index = len(str)-1
+while index >= 0:
+    # print(index)
+    revStr = revStr + str[index] 
+    print(str[index])     
     index -= 1
 
-revStr = str(revList)
+ 
 print(revStr)
 
  
